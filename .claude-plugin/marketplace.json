@@ -1,1 +1,267 @@
-
+{
+  "name": "my-plugins",
+  "owner": {
+    "name": "Raghav Srinivas"
+  },
+  "plugins": [
+    {
+      "name": "codegraph",
+      "source": {
+        "source": "github",
+        "repo": "colbymchenry/codegraph"
+      }
+    },
+    {
+      "name": "spannercg",
+      "source": {
+        "source": "github",
+        "repo": "cloudspannerecosystem/spannercg"
+      }
+    },
+    {
+      "name": "graphify",
+      "source": {
+        "source": "github",
+        "repo": "Graphify-Labs/graphify"
+      }
+    },
+    {
+      "name": "ponytail",
+      "source": {
+        "source": "github",
+        "repo": "DietrichGebert/ponytail"
+      }
+    },
+    {
+      "name": "security-audit-skill",
+      "source": {
+        "source": "github",
+        "repo": "cloudflare/security-audit-skill"
+      }
+    },
+    {
+      "name": "elephant-goldfish-model",
+      "source": {
+        "source": "github",
+        "repo": "google/elephant-goldfish-model"
+      }
+    },
+    {
+      "name": "superpowers",
+      "source": {
+        "source": "github",
+        "repo": "obra/superpowers"
+      }
+    },
+    {
+      "name": "agent-skills",
+      "source": {
+        "source": "github",
+        "repo": "addyosmani/agent-skills"
+      }
+    },
+    {
+      "name": "mattpocock-skills",
+      "source": {
+        "source": "github",
+        "repo": "mattpocock/skills"
+      }
+    },
+    {
+      "name": "grill-me-skill",
+      "source": {
+        "source": "github",
+        "repo": "RobMitt/grill-me-skill"
+      }
+    },
+    {
+      "name": "autoresearch",
+      "source": {
+        "source": "github",
+        "repo": "karpathy/autoresearch"
+      }
+    },
+    {
+      "name": "crewai",
+      "source": {
+        "source": "github",
+        "repo": "crewAIInc/crewAI"
+      }
+    },
+    {
+      "name": "claude-cookbooks",
+      "source": {
+        "source": "github",
+        "repo": "anthropics/claude-cookbooks"
+      }
+    },
+    {
+      "name": "impeccable",
+      "source": {
+        "source": "github",
+        "repo": "pbakaus/impeccable"
+      }
+    },
+    {
+      "name": "stitch-skills",
+      "source": {
+        "source": "github",
+        "repo": "google-labs-code/stitch-skills"
+      }
+    },
+    {
+      "name": "antialgorithm",
+      "source": {
+        "source": "github",
+        "repo": "mankidev/antialgorithm"
+      }
+    },
+    {
+      "name": "ai-studio-skill",
+      "source": {
+        "source": "github",
+        "repo": "scrolltide/ai-studio-skill"
+      }
+    },
+    {
+      "name": "visualize",
+      "source": {
+        "source": "github",
+        "repo": "Aaryan1524/Visualize"
+      }
+    },
+    {
+      "name": "hyperframes",
+      "source": {
+        "source": "github",
+        "repo": "heygen-com/hyperframes"
+      }
+    },
+    {
+      "name": "remotion-skills",
+      "source": {
+        "source": "github",
+        "repo": "remotion-dev/skills"
+      }
+    },
+    {
+      "name": "claude-remotion-skill",
+      "source": {
+        "source": "github",
+        "repo": "haidrrrry/claude-remotion-skill"
+      }
+    },
+    {
+      "name": "claude-shorts-skills",
+      "source": {
+        "source": "github",
+        "repo": "fahniazz/claude-shorts-skills"
+      }
+    },
+    {
+      "name": "sprite-stacking",
+      "source": {
+        "source": "github",
+        "repo": "loktar00/sprite-stacking"
+      }
+    },
+    {
+      "name": "playwright-mcp",
+      "source": {
+        "source": "github",
+        "repo": "microsoft/playwright-mcp"
+      }
+    },
+    {
+      "name": "playwright-cli",
+      "source": {
+        "source": "github",
+        "repo": "microsoft/playwright-cli"
+      }
+    },
+    {
+      "name": "google-workspace-cli",
+      "source": {
+        "source": "github",
+        "repo": "googleworkspace/cli"
+      }
+    },
+    {
+      "name": "youtube-to-agent",
+      "source": {
+        "source": "github",
+        "repo": "JensHeitmann/youtube-to-agent"
+      }
+    },
+    {
+      "name": "last30days-skill",
+      "source": {
+        "source": "github",
+        "repo": "mvanhorn/last30days-skill"
+      }
+    },
+    {
+      "name": "context-mode",
+      "source": {
+        "source": "github",
+        "repo": "mksglu/context-mode"
+      }
+    },
+    {
+      "name": "rtk",
+      "source": {
+        "source": "github",
+        "repo": "rtk-ai/rtk"
+      }
+    },
+    {
+      "name": "caveman",
+      "source": {
+        "source": "github",
+        "repo": "JuliusBrussee/caveman"
+      }
+    },
+    {
+      "name": "caveman-skill",
+      "source": {
+        "source": "github",
+        "repo": "Shawnchee/caveman-skill"
+      }
+    },
+    {
+      "name": "code-review-graph",
+      "source": {
+        "source": "github",
+        "repo": "tirth8205/code-review-graph"
+      }
+    },
+    {
+      "name": "serena",
+      "source": {
+        "source": "github",
+        "repo": "oraios/serena"
+      }
+    },
+    {
+      "name": "jcodemunch-mcp",
+      "source": {
+        "source": "github",
+        "repo": "jgravelle/jcodemunch-mcp"
+      }
+    },
+    {
+      "name": "claude-mem",
+      "source": {
+        "source": "github",
+        "repo": "thedotmack/claude-mem"
+      }
+    },
+    {
+      "name": "agent-reach",
+      "source": {
+        "source": "github",
+        "repo": "Panniantong/Agent-Reach"
+      }
+    }
+  ]
+}
